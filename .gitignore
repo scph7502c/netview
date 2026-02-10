@@ -1,0 +1,8 @@
+netview
+*.exe
+*.out
+*.txt
+
+/dist/
+/bin/
+
